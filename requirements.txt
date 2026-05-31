@@ -76,7 +76,7 @@ httpx==0.28.1
     # via mcp
 httpx-sse==0.4.3
     # via mcp
-idna==3.13
+idna==3.16
     # via
     #   anyio
     #   httpx
